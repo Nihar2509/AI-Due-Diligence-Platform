@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Investor Dashboard</title>
+
+    <link rel="stylesheet" href="investor-dashboard.css">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>AI Venture</h2>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li>
+                <i class="fa-solid fa-building"></i>
+                Browse Startups
+            </li>
+
+            <li>
+                <i class="fa-solid fa-chart-line"></i>
+                Investments
+            </li>
+
+            <li>
+                <i class="fa-solid fa-bookmark"></i>
+                Bookmarks
+            </li>
+
+            <li>
+                <i class="fa-solid fa-comments"></i>
+                Messages
+            </li>
+
+            <li>
+                <i class="fa-solid fa-calendar"></i>
+                Meetings
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+            <li>
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main">
+
+        <!-- Topbar -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Investor Dashboard</h1>
+
+                <p>Welcome Back</p>
+
+            </div>
+
+            <div class="profile">
+
+                <i class="fa-solid fa-bell"></i>
+
+                <img src="https://i.pravatar.cc/45" alt="Profile">
+
+            </div>
+
+        </header>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <h3>Total Startups</h3>
+
+                <h2>156</h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Pending Reviews</h3>
+
+                <h2>32</h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Investments</h3>
+
+                <h2>18</h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Bookmarks</h3>
+
+                <h2>41</h2>
+
+            </div>
+
+        </section>
+
+        <!-- Charts -->
+
+        <section class="chart-section">
+
+            <div class="chart-card">
+
+                <h2>Investment Growth</h2>
+
+                <canvas id="growthChart"></canvas>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h2>Industry Distribution</h2>
+
+                <canvas id="pieChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <!-- Recent Startups -->
+
+        <section class="table-section">
+
+            <h2>Recent Startup Applications</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Company</th>
+
+                        <th>Industry</th>
+
+                        <th>Funding</th>
+
+                        <th>AI Score</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>TechNova</td>
+
+                        <td>AI</td>
+
+                        <td>$500K</td>
+
+                        <td>94</td>
+
+                        <td>Pending</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>GreenEnergy</td>
+
+                        <td>Energy</td>
+
+                        <td>$1.2M</td>
+
+                        <td>88</td>
+
+                        <td>Reviewed</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>MediCareX</td>
+
+                        <td>Healthcare</td>
+
+                        <td>$800K</td>
+
+                        <td>91</td>
+
+                        <td>Approved</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="investor-dashboard.js"></script>
+
+</body>
+
+</html>

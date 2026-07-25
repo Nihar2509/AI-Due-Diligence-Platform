@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+    --primary:#0F172A;
+    --secondary:#1E3A8A;
+    --accent:#2563EB;
+    --bg:#F8FAFC;
+    --white:#FFFFFF;
+    --text:#111827;
+    --gray:#6B7280;
+    --border:#E5E7EB;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+/* =====================
+   Top Bar
+===================== */
+
+.topbar{
+    background:var(--white);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.topbar h1{
+    color:var(--primary);
+}
+
+.topbar input{
+    width:320px;
+    padding:12px 18px;
+    border:1px solid var(--border);
+    border-radius:10px;
+    outline:none;
+    transition:.3s;
+}
+
+.topbar input:focus{
+    border-color:var(--accent);
+    box-shadow:0 0 8px rgba(37,99,235,.2);
+}
+
+/* =====================
+   Filters
+===================== */
+
+.filters{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:30px;
+    flex-wrap:wrap;
+}
+
+.filters select{
+    padding:12px 18px;
+    border:1px solid var(--border);
+    border-radius:10px;
+    background:white;
+    cursor:pointer;
+    min-width:180px;
+}
+
+/* =====================
+   Startup Grid
+===================== */
+
+.startup-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    padding:40px 60px;
+}
+
+/* =====================
+   Startup Card
+===================== */
+
+.startup-card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    position:relative;
+}
+
+.startup-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.startup-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.startup-card h2{
+    padding:18px 20px 5px;
+    color:var(--primary);
+}
+
+.startup-card p{
+    color:var(--gray);
+    padding:0 20px 15px;
+}
+
+/* =====================
+   Badge
+===================== */
+
+.badge{
+    position:absolute;
+    top:15px;
+    right:15px;
+    background:#22C55E;
+    color:white;
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+/* =====================
+   Info
+===================== */
+
+.info{
+    display:flex;
+    justify-content:space-between;
+    padding:0 20px;
+    margin-bottom:20px;
+    color:var(--gray);
+}
+
+/* =====================
+   Progress
+===================== */
+
+.progress{
+    width:90%;
+    height:10px;
+    background:#E5E7EB;
+    margin:0 auto 25px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    background:linear-gradient(90deg,#2563EB,#1E3A8A);
+}
+
+/* =====================
+   Buttons
+===================== */
+
+.buttons{
+    display:flex;
+    gap:10px;
+    padding:0 20px 25px;
+}
+
+.buttons button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    color:white;
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+    transition:.3s;
+}
+
+.buttons button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(37,99,235,.25);
+}
+
+/* =====================
+   Responsive
+===================== */
+
+@media(max-width:768px){
+
+.topbar{
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+}
+
+.topbar input{
+    width:100%;
+}
+
+.startup-grid{
+    padding:20px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+}

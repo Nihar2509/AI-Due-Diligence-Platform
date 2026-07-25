@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Upload Documents</title>
+
+    <link rel="stylesheet" href="upload-documents.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <h1>Document Upload Center</h1>
+
+        <button class="back-btn">
+
+            Dashboard
+
+        </button>
+
+    </header>
+
+    <main class="container">
+
+        <!-- Upload Area -->
+
+        <section class="upload-box">
+
+            <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+
+            <h2>Drag & Drop Files Here</h2>
+
+            <p>
+
+                or click below to upload your documents
+
+            </p>
+
+            <input
+                type="file"
+                id="fileInput"
+                multiple
+                hidden>
+
+            <button id="uploadBtn">
+
+                Choose Files
+
+            </button>
+
+        </section>
+
+        <!-- Required Documents -->
+
+        <section class="documents">
+
+            <h2>Required Documents</h2>
+
+            <div class="document-grid">
+
+                <div class="document-card">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <h3>Pitch Deck</h3>
+                    <p>PDF</p>
+                </div>
+
+                <div class="document-card">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <h3>Financial Statements</h3>
+                    <p>Excel / PDF</p>
+                </div>
+
+                <div class="document-card">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <h3>Business Plan</h3>
+                    <p>PDF</p>
+                </div>
+
+                <div class="document-card">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <h3>Legal Documents</h3>
+                    <p>PDF</p>
+                </div>
+
+                <div class="document-card">
+                    <i class="fa-solid fa-users"></i>
+                    <h3>Founder Resume</h3>
+                    <p>PDF</p>
+                </div>
+
+                <div class="document-card">
+                    <i class="fa-solid fa-table"></i>
+                    <h3>Cap Table</h3>
+                    <p>Excel</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Uploaded Files -->
+
+        <section class="uploaded-files">
+
+            <h2>Uploaded Files</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>File Name</th>
+
+                        <th>Size</th>
+
+                        <th>Status</th>
+
+                        <th>Actions</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="fileTable">
+
+                    <tr>
+
+                        <td colspan="4" style="text-align:center;">
+
+                            No files uploaded yet.
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="upload-documents.js"></script>
+
+</body>
+
+</html>
